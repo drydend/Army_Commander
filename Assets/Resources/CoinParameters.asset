@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af265ae3d20b46ab88bef25aa40f48af, type: 3}
+  m_Name: CoinParameters
+  m_EditorClassIdentifier: Assembly-CSharp::Coins.Parameters.CoinParameters
+  <spawnJumpHeight>k__BackingField: 3
+  <jumpPower>k__BackingField: 2.5
+  <jumps>k__BackingField: 1
+  <jumpDuration>k__BackingField: 0.6
+  <collectDuration>k__BackingField: 0.25
