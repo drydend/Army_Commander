@@ -18,8 +18,6 @@ namespace Units.Models {
         public NavMeshAgent agent;
         public Observed<Vector3> lookDirection { get; set; }
         
-        public Observed<int> groupId;
-        
         public Vector3 defaultLookDirection;
         public UnitSpawnPoint spawnPosition;
         

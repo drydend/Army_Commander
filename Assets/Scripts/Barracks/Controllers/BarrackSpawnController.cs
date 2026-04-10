@@ -54,8 +54,8 @@ namespace Barracks.Controllers {
             
             UnitModel model = new UnitBind(instance).Bind();
             model.spawnPosition.position = unitBasePoint.position;
-            
             _unitsPool.ConnectUnit(instance, model);
+            
             _units.all.Add(model);
             _model.onSpawn.Send();
         }
